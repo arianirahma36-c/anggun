@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+
+    <style>
+        /* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 110px;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* Header Styles */
+.header {
+    background-color: #F6ECE4;
+    padding: 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+
+.logo-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transform: scale(3);
+    transform-origin: left ce;
+}
+
+/* Navigation */
+.nav {
+    margin-left: 8rem;
+}
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: #3d3d3d;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #8B4513;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: #FFFFFF;
+    border: 2px solid #2d2d2d;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    width: 150px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-btn {
+    background-color: #2d2d2d;
+    border: none;
+    padding: 0.5rem 0.75rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.search-btn:hover {
+    background-color: #4a4a4a;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    min-height: calc(100vh - 80px);
+}
+
+.hero-content {
+    flex: 1;
+    background-color: #F6ECE4;
+    padding: 4rem 3rem 3rem 4rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2d2d2d;
+    line-height: 1.2;
+    margin-bottom: 1.5rem;
+}
+
+.hero-text {
+    font-size: 0.9rem;
+    color: #5a5a5a;
+    line-height: 1.8;
+    margin-bottom: 2rem;
+    font-weight: 400;
+}
+
+.order-btn {
+    display: inline-block;
+    width: fit-content;
+    padding: 0.75rem 2rem;
+    background-color: transparent;
+    border: 2px solid #2d2d2d;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #2d2d2d;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.order-btn:hover {
+    background-color: #2d2d2d;
+    color: white;
+}
+
+/* Hero Image Section */
+.hero-image {
+    flex: 1;
+    background-color: #BC6622;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.coffee-cup {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+}
+
+.social-handle {
+    position: absolute;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    color: white;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+    }
+    
+    .hero-content {
+        padding: 3rem 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-image {
+        min-height: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+    
+    .nav-list {
+        gap: 1.5rem;
+    }
+    
+    .nav-link {
+        font-size: 0.85rem;
+    }
+    
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-text {
+        font-size: 0.85rem;
+    }
+    
+    .search-input {
+        width: 120px;
+    }
+}
+
+@media (max-width: 576px) {
+    .header-container {
+        justify-content: center;
+    }
+    
+    .nav-list {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .hero-content {
+        padding: 2rem 1.5rem;
+        text-align: center;
+    }
+    
+    .hero-title {
+        font-size: 1.75rem;
+    }
+    
+    .order-btn {
+        margin: 0 auto;
+    }
+}
+
+    </style>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Coffee - Unrivaled Flavor, Timeless Quality</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <img src="logo hitam.png" alt="Daily coffee logo">
+                </a>
+                </div>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="https://www.instagram.com/dailycoffee_1?igsh=bmU3cWE4eDVxdDN4">Home</a></li>
+                    <li><a href="https://www.instagram.com/dailycoffee_1?igsh=bmU3cWE4eDVxdDN4">About</a></li>
+                    <li><a href="https://www.instagram.com/dailycoffee_1?igsh=bmU3cWE4eDVxdDN4">Product</a></li>
+                    <li><a href="https://www.instagram.com/dailycoffee_1?igsh=bmU3cWE4eDVxdDN4">Contact Us</a></li>
+                </ul>
+            </nav>
+            
+            <div class="search-box">
+                <input type="text" placeholder="Search" class="search-input">
+                <button class="search-btn">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"/>
+                        <path d="M21 21l-4.35-4.35"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Unrivaled Flavor<br>
+                Timeless Quality
+            </h1>
+            <p class="hero-text">
+                Sederhana namun bermakna.<br>
+                Kami hadir untuk melengkapi rutinitas harianmu<br>
+                dengan kopi terbaik yang diproses sepenuh hati.<br>
+                Karena setiap hari dimulai dari satu cangkir yang hebat.
+            </p>
+            <a href="https://www.instagram.com/dailycoffee_1?igsh=bmU3cWE4eDVxdDN4" class="order-btn">Order Now</a>
+        </div>
+        
+        <div  class="hero-image">
+            <div class="coffee-beans coffee-beans-top"></div>
+           
+            <span class="social-handle">@dailycoffee_</span>
+        </div>
+
+         <div style="width: 28rem; z-index: 1000;  position: absolute; right: 24rem;margin-top: -3rem;" class="">
+            <img  src="WhatsApp_Image_2026-01-02_at_21.07.23-removebg-preview.png" alt="Coffee Cup with Latte Art" class="coffee-cup">
+            </div>
+    </main>
+</body>
+</html>
